@@ -74,4 +74,4 @@ Protocol is split into 1 byte command code and additional byte of instruction co
   - 3: Max number of retries exceeded. Flip failed
   - 4 - 254: Implementation specific hardware error code
 - Payload length (probably) `4 bytes `
-  - `u32` pressure sensor value
+  - `u32` ambient pressure sensor value
