@@ -39,18 +39,6 @@ This results in the following command table
 
 Protocol is split into 1 byte command code and additional byte of instruction code. The protocol communication is terminated by a 0-byte.
 
-The following combinations of commands are possible
-
-- Vacuum
-  - Activate
-  - Deactivate
-  - Get state
-- Lighting
-  - Turn on
-  - Turn off
-  - Get state
-- Turn page
-
 ### Command table
 
 | Command   | Instruction  |         Code            |
