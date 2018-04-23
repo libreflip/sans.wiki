@@ -7,7 +7,7 @@
 
 ## Commands
 
-Protocol is split into 1 byte command code and additional byte of instruction code. The protocol communication is terminated by a 0-byte.
+Protocol is split into 1 byte command code and additional byte of instruction code. The protocol communication is terminated by a 0-bit.
 
 ### Command table
 
