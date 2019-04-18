@@ -10,7 +10,7 @@ udev rules _can_ be used to differentiate devices in meaningful ways. They are a
 ## Current Camera Mappings
 These mappings are dependent on which port each camera is plugged into and seem to be consistent between boots.
 
-| Camera | Port   | Mapping | Bus/Device (@boot) | device |
-|--------|--------|---------|--------------------|--------|
-| even   | bottom | 4.1.1   | bus/usb/004/003    | video6 |
-| odd    | top    | 4.1.2   | bus/usb/004/004    | video7 |
+| Camera | Port   | Mapping   | Bus/Device (@boot) | device |
+|--------|--------|-----------|--------------------|--------|
+| even   | bottom | 4-1.1:1.0 | bus/usb/004/003    | video6 |
+| odd    | top    | 4-1.2:1.0 | bus/usb/004/004    | video7 |
